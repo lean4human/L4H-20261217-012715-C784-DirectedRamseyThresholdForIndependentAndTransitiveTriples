@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012715-C784-DirectedRamseyThresholdForIndependentAndTransitiveTriples",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ae9e1a9471f39037ad81fe87d9387b651189c5410fe34d38f68080d97d884215",
+      "source": {
+        "revision": "74d74d8e081d6ef35a606752ff02b5543726bd3d",
+        "path": "README.md",
+        "sha256": "3b4668209067dd9a861fca3e0ad8e0865327207d2af000e1e0405bd3e61a08d5",
+        "authors": [
+          "Jean-Claude Bermond"
+        ],
+        "locator": "Bermond (1974), HAL PDF p. 5, Proposition 2.5 and its proof. The arc-colouring and subgraph conventions are in Section 1 on PDF p. 2.",
+        "prior_credit": "Bermond proved the upper bound and exhibited an eight-vertex obstruction in Proposition 2.5. An independent triple in the first colour is a complete symmetric triple in the complementary arc colour."
+      },
+      "reading": {
+        "en": {
+          "statement": "The exact threshold for an independent set of three vertices or a transitive triangle is $k(3,3)=9$.",
+          "title": "Bermond’s exact directed Ramsey threshold for an independent triple or a transitive triangle",
+          "value": "The exact threshold records both Bermond’s nine-vertex guarantee and the failure of that guarantee at smaller orders."
+        },
+        "zh": {
+          "statement": "三顶点独立集或传递三角形的精确阈值为 $k(3,3)=9$。",
+          "title": "Bermond 的三顶点独立集或传递三角形的精确有向 Ramsey 阈值",
+          "value": "这个精确阈值同时刻画 Bermond 的九顶点必现结论和更小阶数的反例。"
+        }
+      }
+    }
+  }
 }
